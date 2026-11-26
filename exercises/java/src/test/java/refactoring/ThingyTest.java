@@ -11,7 +11,7 @@ import java.nio.charset.StandardCharsets;
 public class ThingyTest {
     @Test
     public void itWorks() throws DecoderException {
-        Thingy thingy = new Thingy();
+        FizzBuzz thingy = new FizzBuzz();
         Assertions.assertEquals(new String(
                         Hex.decodeHex(
                                 "3120322046697a7a20342042757a7a2046697a7a203720382046697a7a2042757a7a203131" +
@@ -25,6 +25,6 @@ public class ThingyTest {
                                         "7a7a2038322038332046697a7a2042757a7a2038362046697a7a2038382038392046697a7a42757a7a20" +
                                         "39312039322046697a7a2039342042757a7a2046697a7a2039372039382046697a7a2042757a7a"),
                         StandardCharsets.UTF_8),
-                thingy.doTheThing());
+                thingy.doFizzBuzz());
     }
 }

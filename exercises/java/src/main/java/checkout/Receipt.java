@@ -11,6 +11,8 @@ class Receipt {
         return text + "Total: " + total;
     }
 
+
+
     void scannedA() {
         text += "A: 50";
         if (++numberOfA % 3 == 0) {
